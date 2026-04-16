@@ -1,0 +1,182 @@
+    :root {
+      --lav-50: #f5f3ff;
+      --lav-100: #ede9fe;
+      --lav-200: #ddd6fe;
+      --lav-300: #c4b5fd;
+      --lav-400: #a78bfa;
+      --lav-500: #8b5cf6;
+      --lav-600: #7c3aed;
+      --lav-700: #6d28d9;
+      --lav-800: #5b21b6;
+      --lav-900: #4c1d95;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Gill Sans MT', 'Gill Sans', Optima, sans-serif;
+      background: linear-gradient(135deg, var(--lav-50) 0%, var(--lav-100) 50%, var(--lav-200) 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.82);
+      border: 1.5px solid var(--lav-300);
+      border-radius: 20px;
+      padding: 2rem 2.2rem 1.8rem;
+      max-width: 420px;
+      width: 100%;
+      box-shadow: 0 4px 32px rgba(139, 92, 246, 0.10);
+    }
+
+    .icon-circle {
+      width: 64px;
+      height: 64px;
+      background: linear-gradient(135deg, var(--lav-400), var(--lav-600));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+    }
+
+    .icon-circle svg { width: 32px; height: 32px; fill: white; }
+
+    h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--lav-800);
+      text-align: center;
+      margin-bottom: 0.3rem;
+      letter-spacing: 0.01em;
+    }
+
+    .subtitle {
+      font-size: 0.85rem;
+      color: var(--lav-500);
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .kwh-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--lav-700);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 0.65rem 1rem;
+      border: 1.5px solid var(--lav-300);
+      border-radius: 10px;
+      font-family: 'Gill Sans MT', 'Gill Sans', Optima, sans-serif;
+      font-size: 1rem;
+      color: var(--lav-900);
+      background: var(--lav-50);
+      outline: none;
+      transition: border-color 0.2s;
+      margin-bottom: 1rem;
+    }
+
+    input[type="text"]:focus { border-color: var(--lav-500); background: white; }
+    input[type="text"]::placeholder { color: var(--lav-300); }
+
+    .btn-classify {
+      width: 100%;
+      padding: 0.72rem 1rem;
+      background: linear-gradient(135deg, var(--lav-500), var(--lav-700));
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Gill Sans MT', 'Gill Sans', Optima, sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      letter-spacing: 0.02em;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+
+    .btn-classify:hover { opacity: 0.92; }
+    .btn-classify:active { transform: scale(0.98); }
+
+    .error-msg {
+      font-size: 0.85rem;
+      color: #b91c1c;
+      font-style: italic;
+      margin-top: 0.6rem;
+      min-height: 1.2em;
+      text-align: center;
+    }
+
+    .result-box {
+      display: none;
+      margin-top: 1.2rem;
+      background: var(--lav-100);
+      border: 1.5px solid var(--lav-300);
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      text-align: center;
+    }
+
+    .result-box .category {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--lav-800);
+      margin-bottom: 0.25rem;
+    }
+
+    .result-box .desc {
+      font-size: 0.88rem;
+      color: var(--lav-600);
+    }
+
+    .result-box .range-pill {
+      display: inline-block;
+      background: var(--lav-200);
+      color: var(--lav-800);
+      font-size: 0.78rem;
+      font-weight: 600;
+      border-radius: 999px;
+      padding: 2px 12px;
+      margin-bottom: 0.5rem;
+    }
+
+    .try-again {
+      display: inline-block;
+      margin-top: 0.7rem;
+      font-size: 0.82rem;
+      color: var(--lav-500);
+      cursor: pointer;
+      text-decoration: underline;
+      background: none;
+      border: none;
+      font-family: inherit;
+    }
+
+    .table-ref {
+      margin-top: 1.5rem;
+      border-top: 1px solid var(--lav-200);
+      padding-top: 1rem;
+    }
+
+    .table-ref p {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--lav-600);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
+    th { color: var(--lav-700); font-weight: 600; padding: 4px 6px; text-align: left; border-bottom: 1px solid var(--lav-200); }
+    td { color: var(--lav-800); padding: 4px 6px; border-bottom: 0.5px solid var(--lav-100); }
+    tr:last-child td { border-bottom: none; }
